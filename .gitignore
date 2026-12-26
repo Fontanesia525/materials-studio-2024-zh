@@ -1,0 +1,14 @@
+**/backup/
+**/.backup-staging-*/
+*.xml
+*.pyc
+__pycache__/
+*.log
+*.zip
+*.exe
+*.dll
+*.xsd
+*.stp
+*.pdb
+*.lic
+.env

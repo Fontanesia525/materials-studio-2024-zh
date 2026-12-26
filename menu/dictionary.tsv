@@ -1,0 +1,519 @@
+﻿English	简体中文
+New Project...	新建项目
+Open Project...	打开项目
+Save Project	保存项目
+New...	新建文档
+Save	保存
+Save As...	另存为
+Import...	导入
+Import URL...	从网址导入
+Export...	导出
+Insert From...	从文件插入
+Close	关闭
+Text Document	文本文档
+3D Atomistic Document	三维原子文档
+3D Atomistic Collection Document	三维原子集合文档
+3D Mesoscale Document	三维介观文档
+HTML Document	网页文档
+Grid Document	网格文档
+Study Table Document	研究表文档
+Perl Script Document	Perl 脚本文档
+Print...	打印
+Print Preview	打印预览
+Page Setup...	页面设置
+E&xit	退出
+Cu&t	剪切
+&Copy	复制
+&Paste	粘贴
+Select &All	全选
+Delete	删除
+Undo	撤销
+Redo	重做
+Revert to Saved	恢复上次保存的版本
+Arrange Icons	排列图标
+Tile Vertically	垂直平铺
+Tile Horizontally	水平平铺
+Cascade	层叠窗口
+Close All	全部关闭
+Windows...	窗口管理
+About Materials Studio	关于软件
+What's New?	版本新功能
+Help Topics	帮助主题
+Using Help	使用帮助
+Getting Started	快速入门
+Tutorials	教程
+BIOVIA on the Web	官方网站
+BIOVIA Support	技术支持
+BIOVIA Community	用户社区
+Materials Studio Home &Page	软件主页
+Standard	标准
+Project	项目
+Scripting	脚本
+Status Bar	状态栏
+Project Log	项目日志
+Server Console	服务器控制台
+Options...	选项
+Bold	加粗
+Italic	斜体
+Underline	下划线
+Align Left	左对齐
+Center	居中
+Align Right	右对齐
+Indent	增加缩进
+Unindent	减少缩进
+Insert Page Number	插入页码
+Number of Pages	总页数
+Font	字体
+Document Title	文档标题
+Job Log	作业日志
+Stop	停止
+Remove	移除
+Stop Live Updates	停止实时更新
+Start Live Updates	开始实时更新
+Download Results	下载结果
+Archive	归档
+Properties	属性
+Remote View	远程查看
+Help	帮助
+Refresh	刷新
+Customize...	自定义
+Description	说明
+Job Id	作业编号
+Gateway	网关
+Server	服务器
+Status	状态
+Progress	进度
+Start Time	开始时间
+Results Folder	结果文件夹
+Job Explorer	作业浏览器
+Remove all completed jobs	移除所有已完成作业
+Archive all completed jobs	归档所有已完成作业
+Modules	模块
+Open	打开
+Insert Into	插入当前文档
+Open Containing Folder	打开所在文件夹
+Rename	重命名
+Cut	剪切
+Copy	复制
+Paste	粘贴
+Folder	新建文件夹
+Sort By	排序方式
+Date Created	创建日期
+Name	名称
+Project Explorer	项目浏览器
+Forcefield Document	力场文档
+Copy Markers	复制标记
+Paste Markers	粘贴标记
+Delete Markers	删除标记
+Chart Selection Mode	图表选择
+Chart Zoom Mode	图表缩放
+Chart Translation Mode	图表平移
+Chart Marker Mode	图表标记
+Chart Viewer	图表查看器
+Chart Viewer Reset View	重置图表视图
+&Deselect All	取消全选
+Chart Cluster Cursor Mode	聚类光标模式
+Find and Replace	查找与替换
+Find Next	查找下一个
+Toggle Breakpoint	切换断点
+Toggle Bookmark	切换书签
+Next Bookmark	下一书签
+Previous Bookmark	上一书签
+Line Numbers	行号
+Whitespace	空白字符
+Syntax Coloring	语法着色
+Outdent	减少缩进
+Auto Indent	自动缩进
+Insert Mode	插入模式
+Viewer Options...	查看器选项
+Clear Contents	清除内容
+Left	左侧
+Right	右侧
+Above	上方
+Below	下方
+Size to Contents	按内容调整大小
+Lock	锁定
+Unlock	解锁
+View	查看详情
+Extract To Collection	提取为集合
+Split Arrays	拆分数组
+Step Backward	上一步
+Step Forward	下一步
+Commit Edit	提交编辑
+Browse Mode	浏览模式
+Edit Mode	编辑模式
+Find...	查找
+Hyperlink	插入超链接
+Unlink	取消超链接
+Image	插入图像
+OrderList	有序列表
+UnorderList	无序列表
+Print	打印
+RemoveFormat	清除格式
+ShowBorders	显示边框
+ShowDetails	显示详情
+HTML &Formatting	网页格式
+Largest	最大
+Larger	较大
+Medium	中等
+Smaller	较小
+Smallest	最小
+AlignLeft	左对齐
+AlignCenter	居中
+AlignRight	右对齐
+HTML Ta&bles	网页表格
+Insert Table	插入表格
+Insert Cell	插入单元格
+Insert Column	插入列
+Insert Row	插入行
+Merge Cells	合并单元格
+Split Cell	拆分单元格
+Delete Cells	删除单元格
+Delete Cols	删除列
+Delete Rows	删除行
+Periodic Range	周期范围
+Display Options	显示选项
+Label	标注
+Display Style	显示样式
+Default Atom Style	默认原子样式
+Hide	隐藏
+Unhide	取消隐藏
+Show Only	仅显示选中项
+Lattice Parameters	晶格参数
+Select Symmetry Images	选择对称等价像
+Lighting	光照
+Spin	绕 Y 轴旋转
+Roll	绕 X 轴翻转
+Rock	左右摆动
+Selection	选择
+Translate	平移
+Trackball	轨迹球旋转
+Zoom	缩放
+Select Parent	选择上级对象
+Select Fragment	选择片段
+Select Substructure Items	选择子结构项
+Reset View	重置视图
+Recenter	重新居中
+View Onto	正视所选平面
+View Across	侧视所选平面
+Fit-to-View	适应窗口
+3D Viewer Tools	三维视图工具
+3D Viewer	三维查看器
+Rock && Roll	摆动与翻转
+3D Movement	三维移动
+Movement	移动
+Move Left	左移
+Move Right	右移
+Move Up	上移
+Move Down	下移
+Move In	向屏幕内移动
+Move Out	向屏幕外移动
+Move Around -Y	绕负 Y 轴转动
+Move Around Y	绕 Y 轴转动
+Move Around -X	绕负 X 轴转动
+Move Around X	绕 X 轴转动
+Move Around -Z	绕负 Z 轴转动
+Move Around Z	绕 Z 轴转动
+Move To	移动到
+Align To	对齐到
+Move To Center	移至中心
+Align Onto View	正对视图
+Align Across View	侧对视图
+Align Horizontal	水平对齐
+Align Vertical	垂直对齐
+Align Left/Right	沿视图 X 轴对齐
+Align In/Out	沿视图 Z 轴对齐
+Align With Screen	与屏幕对齐
+Align With View YZ Plane	与视图 YZ 平面对齐
+Return To Study Table	返回研究表
+Debug	调试
+Run on Server	在服务器运行
+Script Job...	脚本作业
+Check Syntax	检查语法
+MS Martini 3 Forcefield Generator	生成粗粒化力场
+MS Martini 3 Merge Forcefield Files	合并力场文件
+Create Bead Mapping	创建珠子映射
+MS Martini 3 Coarse Grainer	粗粒化建模
+DFTB+ Generate Electronic Parameters	生成电子参数
+DFTB+ Electronic Evaluation	电子评估
+DFTB+ Final Evaluation	最终评估
+DFTB+ Merge Parameters	合并参数
+Stress-Strain	应力与应变
+Select Same Molecules	选择相同分子
+Unique Bond Lengths and Angles	不等价键长与键角
+Statistics of H-Bonds	氢键统计
+Statistics of Molecules	分子统计
+DMol3 PES Scan	势能面扫描
+Trajectory Coarse Grainer	轨迹粗粒化
+Velocity Initialization	初始化速度
+Convert EAM to OFF	转换力场格式
+Z-method Melting Curve	Z 法熔化曲线
+Boltzmann Inversion	玻尔兹曼反演
+Substitutional Disorder	置换无序
+Polymorph Prediction	多晶型预测
+Multiple Trajectory DACF	多轨迹偶极自相关
+Permittivity Loss Spectrum	介电损耗谱
+Calculation	计算
+Adsorption Locator	吸附位点搜索
+Save Settings...	保存设置
+Amorphous Cell	非晶胞
+Construction (Legacy)	旧版构建工具
+Analog Builder	类似物构建器
+Build Analogs	构建类似物
+Backwards	反向播放
+Play	播放
+Pause	暂停
+Mode	模式
+Options	选项
+Defaults	恢复默认值
+Loop	循环
+Bounce	往返播放
+Stop At End	末帧停止
+Animation	动画
+Atom Volumes && Surfaces	原子体积与表面
+Analysis	分析
+Blends	共混物
+Bonds	化学键
+Bond Options	成键选项
+Calculate Bonds	计算化学键
+Delete Bonds	删除化学键
+Monitor Bonding	监测成键
+Calculate Connectivity	计算连接关系
+Calculate Bond Types	确定键类型
+Convert To Kekule	转为凯库勒式
+Convert To Resonant	转为共振式
+Cantera	化学反应动力学
+Reaction Editor	反应编辑器
+CASTEP	平面波计算
+Charges	电荷
+Close Contacts	近距离接触
+Close Contact Options	接触选项
+Calculate Close Contacts	计算近距离接触
+Delete Close Contacts	删除近距离接触
+Monitor Close Contacts	监测近距离接触
+Coarse Grain	粗粒化
+Conformers	构象搜索
+ConQuest	晶体数据库检索
+Functional Groups	官能团
+Motif	结构基元
+CCDC	晶体数据中心
+ConQuest Search	晶体结构检索
+Motif Search	基元检索
+DFTB+	密度泛函紧束缚
+DMol3	密度泛函计算
+Library...	脚本库
+Element Properties	元素属性
+Forcite	经典力场模拟
+Forcefield Manager	力场管理器
+File Transfer	文件传输
+Gaussian	量子化学
+Properties Explorer	属性浏览器
+GULP	晶格模拟
+Hydrogen Bonds	氢键
+Hydrogen Bond Options	氢键选项
+Calculate Hydrogen Bonds	计算氢键
+Delete Hydrogen Bonds	删除氢键
+Monitor Hydrogen Bonding	监测氢键
+Process Builder	过程构建器
+Configuration Builder	构型构建器
+Kinetix	动力学蒙特卡洛
+Mesocite	介观模拟
+MesoDyn	介观动力学
+Crystal Graph	晶体图
+Morphology	晶体形貌
+Crystal &Graph	晶体图
+Motion Groups	运动组
+ONETEP	线性标度密度泛函
+Settings Organizer	设置管理器
+Electronic Configuration	电子排布
+Bead Types	珠子类型
+Modify Bead Type...	修改珠子类型
+Mesostructure	介观结构
+Color By Value	按数值着色
+Build Electrode	构建电极
+Find Equivalent Atoms	查找等价原子
+Physical Systems	物理体系
+Extract To Atomistic Documents	提取为原子文档
+Modify Species	修改物种
+Animation Options	动画选项
+Site View Colors	位点视图配色
+Build Layers	构建层状结构
+Transport Device	输运器件
+Cleave Electrode	切割电极
+Reaction Preview	反应预览
+Mesomolecule	介观分子
+Models...	模型
+QSAR Models	定量构效关系
+Define Function	定义函数
+Single-Wall Nanotube	单壁纳米管
+Multi-Wall Nanotube	多壁纳米管
+Nanorope	纳米绳
+Nanocluster	纳米团簇
+Homopolymer	均聚物
+Block Copolymer	嵌段共聚物
+Random Copolymer	无规共聚物
+Dendrimer	树枝状大分子
+Repeat Unit	重复单元
+Branch Points	支化点
+Polymer Builder	聚合物构建器
+Polymorph	多晶型
+Pipeline Pilot Protocols	建模流程
+QSAR Job...	构效关系作业
+Plot Graph	绘图
+Quick Plot	快速绘图
+Univariate Analysis	单变量分析
+Correlation Matrix	相关矩阵
+Standardize Data...	数据标准化
+Transform Data...	数据变换
+Multiple Linear Regression...	多元线性回归
+Principal Components Analysis...	主成分分析
+Partial Least Squares...	偏最小二乘法
+Similarity...	相似性
+Hierarchical Cluster Analysis...	层次聚类分析
+Nonhierarchical Cluster Analysis...	非层次聚类分析
+Discriminant Analysis...	判别分析
+Cluster Significance Analysis...	聚类显著性分析
+Genetic Function Approximation...	遗传函数逼近
+Genetic Function Approximation Restart...	继续遗传函数逼近
+Neural Network Analysis...	神经网络分析
+Neural Network Analysis Restart...	继续神经网络分析
+Outlier Analysis...	异常值分析
+Apply Results...	应用结果
+Restart Calculation...	重新开始计算
+stub	功能不可用
+View Model	查看模型
+Sort Rows...	行排序
+Sort Rows Ascending	按行升序
+Sort Rows Descending	按行降序
+Filter	筛选
+Inverse Filter	反向筛选
+Show All	全部显示
+Auto-calculate	自动计算
+Calculate	计算
+Format Cells	单元格格式
+Study Table Viewer	研究表查看器
+Lock Columns	锁定列
+Unlock Columns	解锁列
+Grid Viewer	网格查看器
+Build Crystal...	构建晶体
+Build Vacuum Slab...	构建真空层
+Add Atoms	添加原子
+Show Symmetry	显示对称性
+Unbuild Crystal	解除晶体周期性
+Nonperiodic Superstructure	非周期超结构
+Make P1	转为 P1 对称性
+Arrange spins	排列自旋
+Find Symmetry...	查找对称性
+Primitive Cell	原胞
+Conventional Cell	常规晶胞
+Redefine Lattice	重新定义晶格
+Supercell	扩建超胞
+Alternative Setting	变换晶胞设置
+Symmetry Reduction	降低对称性
+Asymmetric Unit	不对称单元
+Build Surface...	构建表面
+Cleave From Crystal	从晶体切面
+Display Range	显示范围
+Lattice Display	晶格显示
+Symmetry	对称性
+Atoms && Bonds	原子与化学键
+Miller Planes	米勒晶面
+Brillouin Zone Path	布里渊区路径
+Vibrational Analysis	振动分析
+Atom Selection	选择原子
+Edit Sets	编辑集合
+Find Patterns	查找结构模式
+QMERA	多尺度模拟
+Powder Diffraction	粉末衍射
+Powder Refinement	粉末精修
+Powder Indexing	粉末指标化
+Powder Solve	粉末结构求解
+Powder QPA	定量物相分析
+Powder Crystallinity	结晶度分析
+Pattern Processing	图谱处理
+Reflex	衍射分析
+Restraints	限制势
+Constraints	约束条件
+Sketch Atom	绘制原子
+Sketch Element	绘图元素
+Sketch Ring	绘制环
+4 Member	四元环
+5 Member	五元环
+6 Member	六元环
+Sketch Fragment	绘制片段
+Modify &Element	更改元素
+Hydrogen	氢
+&Carbon	碳
+&Nitrogen	氮
+&Oxygen	氧
+Ch&lorine	氯
+&Sulfur	硫
+&Phosphorus	磷
+Periodic Table...	元素周期表
+Fragment Browser	片段浏览器
+Define Fragment	定义片段
+Auto-update Hydrogen	自动更新氢原子
+Sketch with Hydrogen	绘制时加氢
+Modify &Bond Type	更改键类型
+Single Bond	单键
+Partial Double Bond	部分双键
+Double Bond	双键
+Triple Bond	三键
+Break Bond	断开化学键
+Ionic Bond	离子键
+Dative Bond	配位键
+Modify &Hybridization	更改杂化方式
+sp (Linear)	直线形
+sp&2 (Trigonal)	平面三角形
+sp&3 (Tetrahedral)	四面体
+Square &Planar	平面正方形
+Trigonal Bipyramidal	三角双锥
+S&quare Pyramidal	四方锥
+Octahedral	八面体
+Automatic	自动
+Measure/Change &Geometry	测量或修改几何参数
+Distance	距离
+Angle	键角
+Torsion	二面角
+Centroid	几何中心
+Best Fit Line	最佳拟合直线
+Best Fit Plane	最佳拟合平面
+Principal Axes	主轴
+Invert Atom	翻转原子构型
+Adjust &Hydrogen	补齐并调整氢原子
+Clean	整理结构
+Atom Editor	原子编辑器
+Sketch	绘制
+Remove Molecule Hierarchy	移除分子层级
+Remove Polymer Hierarchy	移除聚合物层级
+Unbuild Electrode	解除电极结构
+Remove Hessian	移除海森矩阵
+Sorption	吸附模拟
+Superpose Structures	结构叠合
+Synthia	聚合物性质预测
+Mesostructure Template	介观结构模板
+Tree Explorer	树状浏览器
+VAMP	半经验量子化学
+Vectors	矢量
+Volume Visualization	体数据可视化
+Volumetric Selection	体积选择
+Field Distribution	场分布
+Create Slices	创建切片
+Best Fit	最佳拟合
+Parallel to 2nd && 3rd Axis	平行于第二和第三轴
+Parallel to 1st && 3rd Axis	平行于第一和第三轴
+Parallel to 1st && 2nd Axis	平行于第一和第二轴
+Create Isosurface	创建等值面
+View along Slice Normal	沿切片法向观察
+Create Probe	创建探针
+Align Slices	对齐切片
+Color Maps	配色方案
+Create Segregates	创建偏析区
+Analyze Segregated Field	分析偏析场
+Header/Footer	页眉与页脚
+HTML Tables	网页表格
+HTML Formatting	网页格式
+Rock & Roll	摆动与翻转
+Atoms & Bonds	原子与化学键
+Project Explorer Tools	项目浏览器工具
+Job Explorer Tools	作业浏览器工具
